@@ -24,4 +24,4 @@ We may update our Privacy Policy from time to time. Changes will be posted on th
 
 ## Contact Us
 If you have any questions about this Privacy Policy, please contact us at:  
-📧 your.email@example.com
+📧 mustaqimafzal@gmail.com
